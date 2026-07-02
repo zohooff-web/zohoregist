@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Today's Live Class Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Today's Live Class</h1>
+    <p class="sub">Register to join today's session</p>
+
+    <form id="registerForm">
+
+        <input type="text" id="name" placeholder="Full Name" required>
+
+        <input type="email" id="email" placeholder="Email Address" required>
+
+        <input type="tel" id="phone" placeholder="Mobile Number" maxlength="10" required>
+
+        <select id="qualification" required>
+            <option value="">Select Qualification</option>
+            <option>B.Com</option>
+            <option>B.Sc</option>
+            <option>BCA</option>
+            <option>BE/B.Tech</option>
+            <option>MBA</option>
+            <option>M.COM</option>
+            <option>Other</option>
+        </select>
+
+        <button type="submit">Register Now</button>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
